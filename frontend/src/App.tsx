@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { Activity, AlertTriangle, ArrowUpRight, CheckCircle2, Clock3, FileText, Link2, Mail, Radar, Shield, ShieldAlert, ShieldCheck, Sparkles, UploadCloud } from "lucide-react";
 
 type ScanType = "url" | "email" | "message";
@@ -138,7 +138,7 @@ function App() {
   );
 }
 
-function Stat({ icon, label, value, note }: { icon: React.ReactNode; label: string; value: string; note: string }) {
+function Stat({ icon, label, value, note }: { icon: ReactNode; label: string; value: string; note: string }) {
   return <div className="stat-card"><div className="stat-top"><span>{label}</span><i>{icon}</i></div><strong>{value}</strong><small>{note}</small></div>;
 }
 
