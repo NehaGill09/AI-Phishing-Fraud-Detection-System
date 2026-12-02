@@ -66,5 +66,18 @@ pytest
 - Add authentication and server-side scan history.
 - Evaluate a trained classifier only after a documented dataset and baseline exist.
 
+## Project illustrations
+
+These original SVG illustrations are concept art for the repository and are **not screenshots of the running application**.
+
+| Security dashboard concept | URL scanner concept |
+|---|---|
+| ![Security dashboard illustration](assets/illustrations/security-dashboard.svg) | ![Phishing URL scanner illustration](assets/illustrations/phishing-url-scanner.svg) |
+
+### Threat analysis concept
+
+![Threat analysis illustration](assets/illustrations/threat-analysis.svg)
+
 ## Screenshots
+Add genuine screenshots of the running application to `screenshots/` before embedding them here. The illustrations above are design assets, not captured application screens.
 Add genuine screenshots of the running application to `screenshots/` before embedding them here. No illustrative mockups are presented as application screenshots.
