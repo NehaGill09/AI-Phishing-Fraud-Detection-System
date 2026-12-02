@@ -6,7 +6,7 @@ type Finding = { signal: string; evidence: string; points: number };
 type Analysis = { scan_type: ScanType; risk_score: number; severity: string; summary: string; findings: Finding[]; url_count: number; disclaimer: string };
 type HistoryItem = { id: number; label: string; severity: string; score: number; time: string };
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API_URL = import.meta.env.VITE_API_URL || "";
 const samples: Record<ScanType, string> = {
   url: "https://secure-account-verify.example.com/login?continue=account",
   email: "Urgent action required: your account suspended. Verify your account and provide your password at https://bit.ly/account-check",
